@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "joseluis.media",
+  "name": "Media",
+  "version": "1.0.0",
+  "author": "José Luis",
+  "license": "MIT",
+  "homepage": "https://github.com/joseluiss2003/joseluis.media",
+  "description": "Now-playing MPRIS bar widget: a cava audio spectrum with the cover art in a circle, and a panel with cover, title/artist, media controls and a live seek bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "silver/GlassMedia.qml"
+  },
+  "barWidget": {
+    "displayName": "Media",
+    "description": "MPRIS now-playing with a cava spectrum in the bar and a panel with cover art, controls and a live seek bar.",
+    "category": "Widgets",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}

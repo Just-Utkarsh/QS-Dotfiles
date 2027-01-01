@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chyld.easy-capture",
+  "name": "Easy Capture",
+  "version": "0.4.0",
+  "author": "chyld",
+  "license": "MIT",
+  "description": "Capture your screen in a few clicks, without memorizing hotkeys. Screenshot or record regions, apps, or monitors straight from your Omarchy bar, with optional desktop sound, microphone selection, and app capture across screens.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "silver/BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Easy Capture",
+    "description": "Screenshot or record a region, app, or monitor",
+    "category": "Utilities",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

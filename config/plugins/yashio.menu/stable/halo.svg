@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="128" viewBox="0 0 768 128" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="falloff">
+      <stop offset="0" stop-color="#eeeeee"/>
+      <stop offset=".22" stop-color="#eeeeee" stop-opacity=".70"/>
+      <stop offset=".45" stop-color="#eeeeee" stop-opacity=".34"/>
+      <stop offset=".76" stop-color="#eeeeee" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#eeeeee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="384" cy="64" rx="384" ry="64" fill="url(#falloff)"/>
+</svg>

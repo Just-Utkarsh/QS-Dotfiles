@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "yashio.clock",
+  "name": "Sumi Clock",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Date/time label with a calendar popup",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "silver/BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Sumi Clock",
+    "description": "Date/time label with a calendar popup",
+    "category": "Time",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.clock"
+  }
+}

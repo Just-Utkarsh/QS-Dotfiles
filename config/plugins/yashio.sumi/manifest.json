@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "yashio.sumi",
+  "name": "Sumi",
+  "version": "1.0.0",
+  "description": "Shared typography and surfaces for Omarchy panels",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "silver/Sumi.qml"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "yashio.network",
+  "name": "Sumi Network",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Wi-Fi list and connection state",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "silver/Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Sumi Network",
+    "description": "Wi-Fi list and connection state",
+    "category": "Network",
+    "allowMultiple": false
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.network"
+  }
+}

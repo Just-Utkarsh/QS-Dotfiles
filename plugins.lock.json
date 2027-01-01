@@ -1,0 +1,30 @@
+{
+  "joseluis.media": {
+    "url": "https://github.com/joseluiss2003/joseluis.media.git",
+    "revision": "ab930e02d4b07f292cf53b6851efc432e0f7b2c4"
+  },
+  "chyld.easy-capture": {
+    "url": "https://github.com/chyld/omarchy-easy-capture.git",
+    "revision": "96b7b6161acaadc1e24dc6a3f0e657ba17806420"
+  },
+  "io.github.terrifiedbug.omathock": {
+    "url": "https://github.com/TerrifiedBug/omathock.git",
+    "revision": "0d678fb1819ece6b7b43afaadd5a760754b05387"
+  },
+  "bert.dropdeck": {
+    "url": "https://github.com/Bert0424/omarchy-dropdeck.git",
+    "revision": "77c3fb8a7df3258233b6bca3e011ab6ede3ef659"
+  },
+  "io.github.kristoferlund.webcam": {
+    "url": "https://github.com/kristoferlund/omarchy-webcam.git",
+    "revision": "73332ce15f20477fe78b74120d80899068f07a2b"
+  },
+  "yoyo.notification-center": {
+    "url": "https://github.com/Loafer19/omarchy-yet-another-notification-center.git",
+    "revision": "63bc8eb4f1a35a96695cfb7e043eca3692b8e0f7"
+  },
+  "thefreshoffice.speaker-calibrator": {
+    "url": "https://github.com/thefreshoffice/omarchy-speaker-calibrator.git",
+    "revision": "b142b0208cc086adc53dbdad78a73207a3075854"
+  }
+}

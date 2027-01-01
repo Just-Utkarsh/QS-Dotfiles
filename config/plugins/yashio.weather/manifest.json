@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "yashio.weather",
+  "name": "Strip Weather",
+  "version": "1.0.0",
+  "author": "Omarchy",
+  "description": "Weather pill with detail popup",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "silver/BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Strip Weather",
+    "description": "Weather pill with detail popup",
+    "category": "Info",
+    "allowMultiple": false,
+    "settingsForm": "weatherSettings"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.weather"
+  }
+}

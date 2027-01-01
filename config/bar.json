@@ -1,0 +1,117 @@
+{
+  "centerAnchor": "yashio.clock",
+  "layout": {
+    "left": [
+      {
+        "id": "omarchy.spacer",
+        "size": 12
+      },
+      {
+        "id": "yashio.menu"
+      },
+      {
+        "id": "yashio.workspaces",
+        "type": "qml",
+        "source": "~/.config/omarchy/bar/modules/navbar/Workspaces.qml"
+      },
+      {
+        "id": "omarchy.indicators"
+      }
+    ],
+    "center": [
+      {
+        "id": "joseluis.media"
+      },
+      {
+        "id": "yashio.search",
+        "type": "qml",
+        "source": "~/.config/omarchy/bar/modules/navbar/Action.qml",
+        "action": "search"
+      },
+      {
+        "format": "hh:mmAP",
+        "formatAlt": "d MMMM 'W'ww yyyy",
+        "id": "yashio.clock",
+        "verticalFormat": "HH\n—\nmm"
+      },
+      {
+        "id": "yashio.weather"
+      },
+      {
+        "id": "yashio.system",
+        "type": "qml",
+        "source": "~/.config/omarchy/bar/modules/navbar/Action.qml",
+        "action": "system"
+      }
+    ],
+    "right": [
+      {
+        "id": "omarchy.tray"
+      },
+      {
+        "id": "yashio.remmina",
+        "type": "qml",
+        "source": "~/.config/omarchy/bar/modules/navbar/Remmina.qml"
+      },
+      {
+        "id": "chyld.easy-capture"
+      },
+      {
+        "id": "io.github.terrifiedbug.omathock",
+        "soundpack": "drop-holy-panda",
+        "volume": 14,
+        "enabled": false
+      },
+      {
+        "id": "bert.dropdeck"
+      },
+      {
+        "id": "io.github.kristoferlund.webcam",
+        "device": ""
+      },
+      {
+        "id": "omarchy.system-update"
+      },
+      {
+        "id": "omarchy.keyboard-layout"
+      },
+      {
+        "id": "omarchy.spacer",
+        "size": 14
+      },
+      {
+        "id": "yoyo.notification-center"
+      },
+      {
+        "id": "omarchy.agents"
+      },
+      {
+        "id": "omarchy.tailscale"
+      },
+      {
+        "id": "omarchy.bluetooth"
+      },
+      {
+        "id": "yashio.network"
+      },
+      {
+        "id": "thefreshoffice.speaker-calibrator"
+      },
+      {
+        "id": "yashio.audio"
+      },
+      {
+        "id": "omarchy.monitor"
+      },
+      {
+        "id": "omarchy.power"
+      },
+      {
+        "id": "omarchy.spacer",
+        "size": 12
+      }
+    ]
+  },
+  "position": "top",
+  "transparent": false
+}

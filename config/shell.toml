@@ -1,0 +1,62 @@
+[glass]
+opacity = 0          # keep the corners of the bar window clear
+motion = true         # search, scrolling, focus, hover and media expansion
+kanji = true          # false uses Arabic numerals
+spectrum = "hover"    # hover, playing or off
+title-width = 112     # maximum track title width in pixels
+
+panel-radius = 13
+panel-lift = 0.055    # menu compatibility
+
+# Neutral backing for compact menus, tooltips and notification banners.
+[popups]
+background = "#000000"
+background-alpha = 0.55 # frosted area inside the bar and its menus
+text = "#e0e0e0"
+border-width = 0
+border-alpha = 0
+
+[tooltip]
+background = "#080808"
+background-alpha = 0.93
+text = "#e0e0e0"
+border-width = 0
+border-alpha = 0
+
+[menu]
+background-alpha = 0.96
+border = "foreground"
+border-width = 1
+border-alpha = 0.16
+scrim-alpha = 0.32
+selected-border-width = 0
+
+[controls]
+normal-border-alpha = 0
+hover-cursor-border-alpha = 0
+selected-border-alpha = 0
+normal-fill-alpha = 0.06
+hover-cursor-fill-alpha = 0.085
+selected-fill-alpha = 0.18
+hover-cursor-color = "foreground"
+selected-color = "foreground"
+
+[spacing]
+popup-padding = 16
+row-gap = 7
+row-padding-x = 11
+control-padding-y = 6
+
+[notifications]
+background = "#080808"
+background-alpha = 0.93
+text = "#e0e0e0"
+border-width = 0
+border-alpha = 0
+
+[launcher]
+background-alpha = 0.96
+border = "foreground"
+border-width = 1
+border-alpha = 0.17
+scrim-alpha = 0.32
